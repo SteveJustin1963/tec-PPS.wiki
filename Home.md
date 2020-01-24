@@ -1,4 +1,4 @@
-Welcome to the tec-POWER-PLANT wiki!
+Welcome to the tec-PPS wiki!
 
 ## Title
 
